@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-indie: "Indie Flower", cursive;
+}
+
+@layer base {
+  body {
+    @apply font-indie bg-[#fff5f7] text-[#d63384] overflow-x-hidden scroll-smooth;
+  }
+}
+
+@layer utilities {
+  .hand-drawn-border {
+    border: 3px solid currentColor;
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  }
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .rotateY-180 {
+    transform: rotateY(180deg);
+  }
+}
