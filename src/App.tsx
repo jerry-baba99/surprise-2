@@ -156,7 +156,7 @@ export default function App() {
 
       {/* Watermark/Credit */}
       <div className="fixed bottom-4 right-4 text-pink-300 text-sm opacity-50">
-        Made with love ❤️
+        Made with ❤️ by Jerry
       </div>
     </div>
   );
